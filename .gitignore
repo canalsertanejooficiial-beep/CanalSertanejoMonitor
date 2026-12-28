@@ -1,0 +1,12 @@
+# Build do .NET
+bin/
+obj/
+dist/
+*.pdb
+*.user
+.vs/
+
+# Arquivos de sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
